@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Reading Load</title>
+  <link rel="icon" href="icon48.png">
+  <link rel="stylesheet" href="planner.css">
+</head>
+<body>
+  <main>
+    <header>
+      <p id="page"></p>
+      <h1 id="total" aria-live="polite">Pick your readings</h1>
+      <p id="daily" aria-live="polite">Tick the ones you need to read, then estimate the time.</p>
+    </header>
+
+    <section class="controls">
+      <label>Finish by <input type="date" id="due"></label>
+      <label>Words per minute <input type="number" id="speed" min="50" max="1000" step="5"></label>
+      <button id="test" type="button" class="quiet">Test my speed</button>
+    </section>
+
+    <ul id="list"></ul>
+    <p id="empty" hidden></p>
+
+    <div class="actions">
+      <button id="estimate" type="button">Estimate time</button>
+      <button id="none" type="button" class="quiet">Untick all</button>
+    </div>
+  </main>
+
+  <dialog id="dialog">
+    <h2>Test your reading speed</h2>
+    <p id="intro">Press start, read at your normal pace, then press done.</p>
+    <div id="passage" hidden>
+      <p>Most people guess badly when asked how long a task will take. Psychologists call this the planning fallacy. We picture the work going smoothly, and we forget the pauses, the hard paragraphs and the message that arrives halfway through. Reading is a good example. A chapter looks short when it is a single line on a course page, so it is easy to leave it until the night before class.</p>
+      <p>A better method is to measure instead of guess. Count the words, find out how fast you read, and divide one by the other. The answer will not be perfect. A page of dense theory takes longer than a page of history, and a tired reader is slower than a rested one. Still, a rough number is far more useful than a hopeful feeling.</p>
+      <p>Once you have the number, spread it out. Four hours of reading sounds like a lost evening, but forty minutes a day for six days feels manageable. You also remember more, because each session gives your mind a chance to return to the ideas and connect them. Small, regular sessions beat one long push.</p>
+    </div>
+    <div class="actions">
+      <button id="timer" type="button">Start</button>
+      <button id="close" type="button" class="quiet">Cancel</button>
+    </div>
+  </dialog>
+
+  <script type="module" src="planner.js"></script>
+</body>
+</html>

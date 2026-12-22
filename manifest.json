@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Reading Load",
+  "version": "0.2.0",
+  "description": "Adds up the readings on a course page and tells you how long they will take.",
+  "minimum_chrome_version": "116",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "optional_host_permissions": ["https://*/*", "http://*/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Plan the readings on this page" },
+  "icons": { "16": "icon16.png", "48": "icon48.png", "128": "icon128.png" }
+}
