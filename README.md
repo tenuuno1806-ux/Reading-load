@@ -2,9 +2,7 @@
 
 A Chrome extension that adds up the readings on a course page and tells you how long they will take.
 
-<!-- Add a screenshot: save it as screenshot.png in this folder, then remove these comment marks.
 ![Reading Load showing a total time and daily plan](screenshot.png)
--->
 
 ## Why
 
